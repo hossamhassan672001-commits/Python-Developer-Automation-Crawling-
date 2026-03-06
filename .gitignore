@@ -1,0 +1,11 @@
+venv/
+__pycache__/
+*.pyc
+debug_iteration_*.png
+videos/
+task1_results.txt
+allimages.json
+visible_images_only.json
+.vscode/
+.idea/
+.DS_Store
