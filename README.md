@@ -22,3 +22,9 @@ This project contains automation scripts for web crawling and scraping, includin
    ```bash
    python task3_scraping.py
    ```
+
+## Deliverables
+
+- **Project Files**: All automation scripts and system design documents in this repository.
+- **README.MD**: This documentation.
+- **AI/LLM Prompts**: Logged in [PROMPTS.md](PROMPTS.md).
